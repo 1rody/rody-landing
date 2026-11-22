@@ -2,7 +2,7 @@
     //import images
     import arkhan from "#lib/assets/backgrounds/projects/arkhan.png";
     import karasu from "#lib/assets/backgrounds/projects/karasuBanner.png";
-    import unseen from "#lib/assets/backgrounds/projects/Unseen.png";
+    import coffee from "#lib/assets/backgrounds/projects/coffee.png";
     import TransitionImage from "#lib/assets/backgrounds/PIXEL.svg";
 
     const projects = [
@@ -21,10 +21,10 @@
             concept: "/pageforconcept"
         },
         {
-            title: "Unseen",
-            description: "Imagine a world... unseen is an plataform developed to unify email, calendar, LLM, notes and sync all of them between the apps.",
-            image: unseen,
-            view: "https://www.unseen.domain",
+            title: "The best coffee",
+            description: "A simple landingpage for an coffee shop, developed to show my skills using svelte and add more context to the POO project java-coffee apresentation",
+            image: coffee,
+            view: "https://cafein-landing.vercel.app/",
             concept: "/pageforconcept"
         }
     ];
