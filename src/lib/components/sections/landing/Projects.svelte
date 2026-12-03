@@ -47,8 +47,8 @@
     <div id="project-section" class="relative  border-b-1 mt-30 z-10 mb-10 flex w-full flex-col overflow-hidden items-center justify-center p-5 gap-40">
     <!-- Migracao para svelte (de projects.map to #each) -->
     {#each projects as project, index (project.title)}
-        <div class="flex items-center  project flex-wrap lg:flex-nowrap justify-center  {index % 2 === 1 ? 'lg:flex-row-reverse flex-col lg:flex-nowrap lg:text-right' : ''}" >
-            <img alt={`${project.title} project image`} src={project.image} class="duration-200 hover:scale-106  overflow-hidden " />
+        <div class="flex items-center  project flex-wrap lg:flex-nowrap justify-center  {index % 2 === 1 ? 'lg:flex-row-reverse  w-full  lg:w-fit flex-col lg:flex-nowrap lg:text-right' : ''}" >
+            <img alt={`${project.title} project image`} src={project.image} class="duration-200 hover:scale-106  lg:w-fit  w-full overflow-hidden " />
             <div class="flex md:w-full flex-col p-5  flex-wrap text-background">
                 <h2 translate="no" class="lg:text-6xl uppercase  text-4xl font-black">
                     {project.title}
