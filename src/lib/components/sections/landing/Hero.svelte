@@ -12,10 +12,10 @@
             </p>
         <h1 class="dark:text-white text-20xl lg:mt-20 flex items-center justify-center flex-wrap font-climate font-bold w-full z-2 overflow-hidden text-center uppercase start-show leading-none"> rody' </h1>
             <div translate="no" class="z-40  h-fit duration-200 text-foreground p-4 gap-10 hidden lg:flex w-full px-10 justify-between">
-                <a class="hover:bg-foreground hover:text-background" href="/socials">Socials</a>
+                <a class="hover:bg-foreground hover:text-background" href="https://lynko-project.vercel.app/lynko/rody">Socials</a>
                 <a class="hover:bg-foreground hover:text-background" href="/papers">Papers</a>
-                <a class="hover:bg-foreground hover:text-background" href="/linkedin">Linkedin</a>
-                <a class="hover:bg-foreground hover:text-background" href="/linkedin">Resume</a>
+                <a class="hover:bg-foreground hover:text-background" href="https://www.linkedin.com/in/rodolfo-falc%C3%A3o-03b27a379/">Linkedin</a>
+                <a class="hover:bg-foreground hover:text-background" href="/resume">Resume</a>
             </div>
         <div class="border-t-1 text-foreground uppercase lg:text-xl text-sm flex  justify-between lg:p-10 p-2 w-full border-white/15 lg:h-1/2">
             <p class="text-left hidden md:flex lg:flex">

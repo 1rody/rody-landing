@@ -53,7 +53,7 @@
                 </a>
             </li>
             <li class="hover:bg-gray-200 active:scale-95 w-fit flex duration-200">
-                <a href="/socials" onmouseenter={playHover} onclick={playSwoosh}>
+                <a href="https://lynko-project.vercel.app/lynko/rody" onmouseenter={playHover} onclick={playSwoosh}>
                     SOCIALS
                 </a>
             </li>

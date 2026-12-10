@@ -8,9 +8,9 @@
     }
     const socials: Social[] = [
             {name: "Github", url: "https://github.com/1rody"},
-            {name: "Linkedin", url: "https://www.linkedin.com/in/rody-1r0-dy/"},
+            {name: "Linkedin", url: "https://www.linkedin.com/in/rodolfo-falc%C3%A3o-03b27a379/"},
             {name: "Email", url: "mailto:comercial.rodolfo@proton.me"},
-            {name: "Linktee", url: "google.com"},
+            {name: "Linktee", url: "https://lynko-project.vercel.app/lynko/rody"},
     ];
 </script>
 
